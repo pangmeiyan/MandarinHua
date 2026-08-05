@@ -240,7 +240,7 @@ body {
 }
 @media screen and (max-width: 1200px) {
   .feature .feature-col {
-    border-right: 1px solid #eaeaea;
+    border: 1px solid #eaeaea;
   }
 }
 
